@@ -1,0 +1,31 @@
+# --- RENDER ENVIRONMENT VARIABLES ---
+# Copy these keys into the Render Dashboard's "Environment" section
+
+# Server Port (Render usually uses 10000)
+PORT=10000
+
+# Your Vercel Frontend URL (e.g., https://your-app.vercel.app)
+FRONTEND_URL=
+
+# MongoDB Connection String (from MongoDB Atlas)
+MONGO_DB_URL=
+
+# Gmail SMTP Credentials (for sending emails)
+SMTP_USER=
+SMTP_PASS=
+
+# JWT Secret (Any random string for token encryption)
+JWT_SECRET=
+
+# Google AI Key (from Google AI Studio)
+GEMINI_API_KEY=
+
+# Optional: Coding Engine (Judge0)
+JUDGE0_API_KEY=
+JUDGE0_HOST=http://localhost:2358
+
+# Environment Mode
+NODE_ENV=production
+
+# Python AI Intelligence Service URL (e.g., https://your-python-service.onrender.com/analyze)
+PYTHON_CV_URL=
